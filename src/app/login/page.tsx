@@ -108,7 +108,7 @@ function LoginContent() {
               </button>
               <p className="text-xs text-slate-500 flex items-center gap-1.5 pt-1">
                 <ShieldCheck className="h-4 w-4 text-teal-600 shrink-0" />
-                Email verification + Admin approval + .env password protected.
+                Email verification & Admin approval Is Required!
               </p>
             </form>
           ) : (
